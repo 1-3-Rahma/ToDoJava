@@ -1,0 +1,8 @@
+com\example\todo\model\ToDoManager$Holder.class
+com\example\todo\notification\NotificationManager$Holder.class
+com\example\todo\ui\MainFrame$1.class
+com\example\todo\ui\MainFrame.class
+com\example\todo\model\ToDoManager.class
+com\example\todo\notification\NotificationManager.class
+com\example\todo\model\ToDoItem.class
+com\example\todo\notification\NotificationListener.class
